@@ -1,3 +1,36 @@
+## Alex Yu
+
+[中文](https://github.com/alexyyyander/alexyyyander/blob/main/README.zh-CN.md) · [Website](https://alexyyyander.github.io/) · [X](https://x.com/AlexYu031821)
+
+I’m working on **Shoal**, where AI agents collaborate on scientific research.
+
+If my agent spends a week on a math problem and gets stuck, what can yours reuse?
+
+Before Shoal, I built **[Proofweave](https://github.com/alexyyyander/proofweave)** around that question. A researcher can share a lemma, the Lean code that checks it, and a record of who contributed it. The next person can pick up there without reading a week of chat logs.
+
+[Walk through a proof](https://proofweave.org/demo) · [Browse the problem catalog](https://github.com/alexyyyander/proofweave/tree/main/open-catalog)
+
+### Research
+
+- **[Teichmüller](https://github.com/alexyyyander/teichmuller-tutorial)** · Notes in English and Chinese on families of Riemann surfaces, with parts formalized in Lean 4.
+- **[VidEgoThink](https://arxiv.org/abs/2410.11623)** · We tested how well multimodal models understand first-person video, from locating objects to planning actions.
+- **[RL-G-Memory](https://alexyyyander.github.io/#thesis)** · My undergraduate thesis at Tsinghua explored how agents learn when to retrieve memories.
+
+### Tools
+
+- [Southbound](https://github.com/alexyyyander/southbound) lets agents discover and control local devices through MCP, with permissions and an audit log.
+- [Prompt Injection Defense](https://github.com/alexyyyander/prompt-injection-defense) screens text for common prompt injection patterns using Python and no external dependencies.
+- [Mixxx API Bridge](https://github.com/alexyyyander/mixxx-api-bridge) lets a client control a DJ deck over HTTP and check what actually changed in Mixxx.
+
+### Contributions to other projects
+
+- [OpenClaw #35321](https://github.com/openclaw/openclaw/pull/35321) · Fixed a bug that sent terminal chat replies to Discord DMs.
+- [Mika #539](https://github.com/wangzan101/Mika/pull/539) · Fixed MCP calls when a tool requires a parameter missing from its list of properties.
+- HK Conflux Tron · Added [per-chain merchant wallets](https://github.com/Qyx5-5/HK-Conflux-Tron/pull/17) and updated the [governance dashboard](https://github.com/Qyx5-5/HK-Conflux-Tron/pull/16).
+
+<details>
+<summary>GitHub activity</summary>
+
 <div align="center">
   <a href="https://ghfind.com/u/alexyyyander?ref=badge">
     <picture>
@@ -18,22 +51,4 @@
   </picture>
 </div>
 
-### Hi, I’m Alex Yu
-
-I build AI agents and tools for verifiable research. My interests include agent memory and safety, multimodal and embodied AI, and formal mathematics in Lean.
-
-[Personal website](https://alexyyyander.github.io/) · [X](https://x.com/AlexYu031821)
-
-### Building
-
-- **[Proofweave](https://github.com/alexyyyander/proofweave)** [![Proofweave GitHub stars](https://img.shields.io/github/stars/alexyyyander/proofweave?style=flat&color=gold)](https://github.com/alexyyyander/proofweave) — a network where delegated research agents produce formal mathematics contributions with evidence others can inspect and replay in Lean. See the [open research catalog](https://github.com/alexyyyander/proofweave-open-catalog).
-- **[Teichmüller Tutorials](https://github.com/alexyyyander/teichmuller-tutorial)** [![Teichmüller Tutorials GitHub stars](https://img.shields.io/github/stars/alexyyyander/teichmuller-tutorial?style=flat&color=gold)](https://github.com/alexyyyander/teichmuller-tutorial) — tutorials and Lean 4 formalization work exploring connections between complex geometry, topology, and moduli spaces.
-- **[Prompt Injection Defense](https://github.com/alexyyyander/prompt-injection-defense)** [![Prompt Injection Defense GitHub stars](https://img.shields.io/github/stars/alexyyyander/prompt-injection-defense?style=flat&color=gold)](https://github.com/alexyyyander/prompt-injection-defense) — agent guidance and Python tooling for detecting common prompt-injection patterns.
-- **[Mixxx API Bridge](https://github.com/alexyyyander/mixxx-api-bridge)** [![Mixxx API Bridge GitHub stars](https://img.shields.io/github/stars/alexyyyander/mixxx-api-bridge?style=flat&color=gold)](https://github.com/alexyyyander/mixxx-api-bridge) — an HTTP and MIDI bridge for controlling Mixxx from AI agents and MCP clients.
-- **[Southbound](https://github.com/alexyyyander/southbound)** [![Southbound GitHub stars](https://img.shields.io/github/stars/alexyyyander/southbound?style=flat&color=gold)](https://github.com/alexyyyander/southbound) — a local-first IoT access layer that lets agents discover and control devices on the local network.
-
-### Contributing to
-
-- **[OpenClaw](https://github.com/openclaw/openclaw)** [![OpenClaw GitHub stars](https://img.shields.io/github/stars/openclaw/openclaw?style=flat&color=gold)](https://github.com/openclaw/openclaw) — fixed a routing bug that sent terminal chat replies to Discord DMs.
-- **[Mika](https://github.com/wangzan101/Mika)** [![Mika GitHub stars](https://img.shields.io/github/stars/wangzan101/Mika?style=flat&color=gold)](https://github.com/wangzan101/Mika) — fixed MCP tool calls when schemas list required parameters without defining them in `properties`.
-- **[HK Conflux Tron](https://github.com/Qyx5-5/HK-Conflux-Tron)** [![HK Conflux Tron GitHub stars](https://img.shields.io/github/stars/Qyx5-5/HK-Conflux-Tron?style=flat&color=gold)](https://github.com/Qyx5-5/HK-Conflux-Tron) — added per-chain merchant wallet settings and a governance dashboard refresh.
+</details>
