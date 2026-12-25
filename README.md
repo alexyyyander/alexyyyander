@@ -13,7 +13,7 @@ Before Shoal, I built **[Proofweave](https://github.com/alexyyyander/proofweave)
 ### Research
 
 - **[Teichmüller](https://github.com/alexyyyander/teichmuller-tutorial)** · Notes in English and Chinese on families of Riemann surfaces, with parts formalized in Lean 4.
-- **[VidEgoThink](https://arxiv.org/abs/2410.11623)** · We tested how well multimodal models understand first-person video, from locating objects to planning actions.
+- **[VidEgoThink](https://arxiv.org/abs/2410.11623)** · [Co-first author](https://arxiv.org/pdf/2410.11623#page=1). We tested how well multimodal models understand first-person video, from locating objects to planning actions.
 - **[RL-G-Memory](https://alexyyyander.github.io/#thesis)** · My undergraduate thesis at Tsinghua explored how agents learn when to retrieve memories.
 
 ### Tools
