@@ -13,7 +13,7 @@
 ### 研究
 
 - **[Teichmüller](https://github.com/alexyyyander/teichmuller-tutorial)** · 关于黎曼曲面族的中英文笔记，部分内容用 Lean 4 做了形式化。
-- **[VidEgoThink](https://arxiv.org/abs/2410.11623)** · 我们用第一视角视频评测多模态模型，看它能否找到物体、回答问题、规划动作和判断任务完成情况。
+- **[VidEgoThink](https://arxiv.org/abs/2410.11623)** · [共同一作](https://arxiv.org/pdf/2410.11623#page=1)。我们用第一视角视频评测多模态模型，看它能否找到物体、回答问题、规划动作和判断任务完成情况。
 - **[RL-G-Memory](https://alexyyyander.github.io/#thesis)** · 我在清华的本科毕业论文，研究如何用强化学习让多智能体系统学会什么时候该检索记忆。
 
 ### 做过的工具
